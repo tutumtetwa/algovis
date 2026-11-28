@@ -18,3 +18,7 @@ React 19 · D3 · Zustand · Tailwind · `react-zoom-pan-pinch` · deployed on V
 npm install
 npm start          # http://localhost:3000
 ```
+
+## License
+
+MIT
